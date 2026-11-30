@@ -12,7 +12,7 @@ window.VAQUINHA_CONFIG = {
   chavePix: "campos.caina@gmail.com",
 
   // 👉 ALTERE AQUI CONFORME AS CONTRIBUIÇÕES CHEGAREM:
-  valorArrecadado: 600,
+  valorArrecadado: 630,
 
   // Níveis de evolução da aliança (estilo stretch goals do Catarse)
   niveis: [
@@ -47,5 +47,6 @@ window.VAQUINHA_CONFIG = {
     { nome: "Fernando Lyra", recado: "Muitas felicidades para o casal!🥰🥰🥰" },
     { nome: "Mariana Machado", recado: "Parabéns ao casal! Que seja o início de uma fase ainda mais feliz e repleta de cumplicidade, tolerância e amor" },
     { nome: "Jaime", recado: "🥰" },
+    { nome: "Ana Paula Batista Coelho", recado: "🥰" },
   ]
 };
