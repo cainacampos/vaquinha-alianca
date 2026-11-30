@@ -289,9 +289,9 @@
 
     .next-goal-hint {
       margin-top: 12px;
-      font-size: 0.84rem;
+      font-size: 0.88rem;
       font-weight: 600;
-      color: #8b6630;
+      color: var(--ink-main);
     }
 
     /* ESTATÍSTICAS */
@@ -311,11 +311,12 @@
     }
 
     .stat-val {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 1.65rem;
+      font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+      font-size: 1.5rem;
       font-weight: 700;
       color: var(--olive-deep);
       line-height: 1.1;
+      letter-spacing: -0.02em;
     }
 
     .stat-label {
@@ -350,7 +351,7 @@
 
     .progress-labels {
       display: flex;
-      justify-content: space-between;
+      justify-content: flex-end;
       gap: 8px;
       flex-wrap: wrap;
       font-size: 0.82rem;
@@ -728,7 +729,7 @@
           </div>
           <div class="stat-box">
             <div class="stat-val" id="stat-percent">0%</div>
-            <div class="stat-label">Da Meta Mínima</div>
+            <div class="stat-label">Da Meta dos Sonhos</div>
           </div>
           <div class="stat-box">
             <div class="stat-val" id="stat-supporters">0</div>
@@ -749,7 +750,6 @@
             <div class="progress-bar-fill" id="progress-fill"></div>
           </div>
           <div class="progress-labels">
-            <span>Meta Mínima: <strong id="min-goal-text">R$ 0</strong></span>
             <span>Meta dos Sonhos: <strong id="max-goal-text">R$ 0</strong></span>
           </div>
         </div>
@@ -842,13 +842,12 @@
         : [];
 
       document.getElementById('stat-raised').textContent = formatCurrency(total);
-      document.getElementById('stat-percent').textContent = `${percentMin}%`;
+      document.getElementById('stat-percent').textContent = `${percentTotal}%`;
       document.getElementById('stat-supporters').textContent = supporters.length;
 
       const progressBar = document.getElementById('progress-bar');
       progressBar.setAttribute('aria-valuenow', String(percentTotal));
       document.getElementById('progress-fill').style.width = `${percentTotal}%`;
-      document.getElementById('min-goal-text').textContent = formatCurrency(minGoal);
       document.getElementById('max-goal-text').textContent = formatCurrency(maxGoal);
 
       // Descobrir último nível alcançado e próximo objetivo
