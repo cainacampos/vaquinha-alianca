@@ -12,7 +12,7 @@ window.VAQUINHA_CONFIG = {
   chavePix: "campos.caina@gmail.com",
 
   // 👉 ALTERE AQUI CONFORME AS CONTRIBUIÇÕES CHEGAREM:
-  valorArrecadado: 1030,
+  valorArrecadado: 1090,
 
   // Níveis de evolução da aliança (estilo stretch goals do Catarse)
   niveis: [
@@ -51,6 +51,7 @@ window.VAQUINHA_CONFIG = {
     { nome: "Janine Oliveira", recado: "Gloria a Deus! Mt.7:24-25 Deus abençõe o casamento de vocês" },
     { nome: "Jonas Neves", recado: "Cainã, desejo a vocês uma vida inteira de amor, cumplicidade, respeito e felicidade!Tenho por você uma enorme admiração. É muito gratificante acompanhar sua trajetória e reconhecer a pessoa que você é, pelos seus valores, seu caráter e pela maneira como conduz a vida. Minha admiração por você vai muito além das palavras.Que essa nova etapa seja repleta de conquistas, alegrias e que vocês saibam, a cada dia, fortalecer ainda mais essa união. Que nunca faltem motivos para sorrir, sonhos para realizar e amor para compartilhar.Que Deus abençoe imensamente essa união e que vocês construam juntos uma linda história, daquelas que se tornam cada vez mais especiais com o passar dos anos.Um grande abraço e toda a felicidade do mundo ao casal!" },
     { nome: "Paulo Trinchão", recado: "🥰" },
+    { nome: "Lais Baião", recado: "Que a vida de vocês seja cada dia feliz e cheia de amor 🩷" },
 
   ]
 };
