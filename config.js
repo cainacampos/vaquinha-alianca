@@ -12,7 +12,7 @@ window.VAQUINHA_CONFIG = {
   chavePix: "campos.caina@gmail.com",
 
   // 👉 ALTERE AQUI CONFORME AS CONTRIBUIÇÕES CHEGAREM:
-  valorArrecadado: 1265,
+  valorArrecadado: 1365,
 
   // Níveis de evolução da aliança (estilo stretch goals do Catarse)
   niveis: [
@@ -55,6 +55,7 @@ window.VAQUINHA_CONFIG = {
     { nome: "Núbia", recado: "🥰" },
     { nome: "Andreia Almeida", recado: "Desejo saúde e felicidades aos noivos! Parabéns! 🎉" },
     { nome: "Aline Carmo Costa", recado: "🥰" },
+    { nome: "Gabriel Costa Campos", recado: "🥰" },
 
   ]
 };
