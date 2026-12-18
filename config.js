@@ -57,7 +57,7 @@ window.VAQUINHA_CONFIG = {
     { nome: "Aline Carmo Costa", recado: "🥰" },
     { nome: "Gabriel Costa Campos", recado: "🥰" },
     { nome: "Diego Barral", recado: "Parabéns ao casal! Felicidades!!" },
-    { nome: "Sergio Costa", recado: "Que Deus abençoe o lar de vocês, firme as promessas do altar e guie cada decisão a dois. Se Marilia precisar bater em cainã chama a gente 😎" },
+    { nome: "Sergio Costa", recado: "Que Deus abençoe o lar de vocês, firme as promessas do altar e guie cada decisão a dois. Se Marília precisar bater em Cainã chama a gente 😎" },
 
   ]
 };
