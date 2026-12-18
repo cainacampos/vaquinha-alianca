@@ -12,7 +12,7 @@ window.VAQUINHA_CONFIG = {
   chavePix: "campos.caina@gmail.com",
 
   // 👉 ALTERE AQUI CONFORME AS CONTRIBUIÇÕES CHEGAREM:
-  valorArrecadado: 1500,
+  valorArrecadado: 1600,
 
   // Níveis de evolução da aliança (estilo stretch goals do Catarse)
   niveis: [
@@ -58,6 +58,7 @@ window.VAQUINHA_CONFIG = {
     { nome: "Gabriel Costa Campos", recado: "🥰" },
     { nome: "Diego Barral", recado: "Parabéns ao casal! Felicidades!!" },
     { nome: "Sergio Costa", recado: "Que Deus abençoe o lar de vocês, firme as promessas do altar e guie cada decisão a dois. Se Marília precisar bater em Cainã chama a gente 😎" },
+    { nome: "Ivon Fiuza", recado: "Eu amo ver a felicidade das pessoas que nasceram para se amar. Vocês são meus filhos lindos. Cheios de vitalidade, sonhos e alegrias. Que o bom Senhor Jeová Deus forme o cordão tríplice com vocês para que nunca faltem bênçãos e felicidade. Que os votos de união se renove todos os dias de suas vidas. ❤️❤️" },
 
   ]
 };
