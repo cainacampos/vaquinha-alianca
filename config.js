@@ -12,7 +12,7 @@ window.VAQUINHA_CONFIG = {
   chavePix: "campos.caina@gmail.com",
 
   // 👉 ALTERE AQUI CONFORME AS CONTRIBUIÇÕES CHEGAREM:
-  valorArrecadado: 1600,
+  valorArrecadado: 2100,
 
   // Níveis de evolução da aliança (estilo stretch goals do Catarse)
   niveis: [
